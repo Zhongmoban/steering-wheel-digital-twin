@@ -1,0 +1,272 @@
+{
+  "joints": [
+    {
+      "xyz": [
+        0.0,
+        0.0,
+        0.04
+      ],
+      "name": "fixed",
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": 0,
+      "velocity": 0,
+      "type": "fixed",
+      "child": "Link_0",
+      "upper": 0,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "parent": "world"
+    },
+    {
+      "xyz": [
+        0.0,
+        0.0,
+        0.10265
+      ],
+      "name": "joint_1",
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": -6.28,
+      "velocity": 2.09,
+      "type": "continuous",
+      "child": "Link_1",
+      "upper": 6.28,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "Link_0"
+    },
+    {
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "joint_2",
+      "rpy": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "lower": -1.48,
+      "velocity": 2.09,
+      "type": "continuous",
+      "child": "Link_2",
+      "upper": 4.62,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "Link_1"
+    },
+    {
+      "xyz": [
+        0.595,
+        0.0,
+        0.0
+      ],
+      "name": "joint_3",
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": -3.05,
+      "velocity": 2.09,
+      "type": "continuous",
+      "child": "Link_3",
+      "upper": 3.05,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "Link_2"
+    },
+    {
+      "xyz": [
+        0.5715,
+        0.0,
+        -0.1315
+      ],
+      "name": "joint_4",
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lower": -1.48,
+      "velocity": 3.14,
+      "type": "continuous",
+      "child": "Link_4",
+      "upper": 4.62,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "Link_3"
+    },
+    {
+      "xyz": [
+        0.0,
+        -0.115,
+        0.0
+      ],
+      "name": "joint_5",
+      "rpy": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "lower": -6.28,
+      "velocity": 3.14,
+      "type": "continuous",
+      "child": "Link_5",
+      "upper": 6.28,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "Link_4"
+    },
+    {
+      "xyz": [
+        0.0,
+        0.1035,
+        0.0
+      ],
+      "name": "joint_6",
+      "rpy": [
+        -1.5708,
+        0.0,
+        0.0
+      ],
+      "lower": -6.28,
+      "velocity": 3.14,
+      "type": "continuous",
+      "child": "Link_6",
+      "upper": 6.28,
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "parent": "Link_5"
+    }
+  ],
+  "links": [
+    {
+      "mesh": "base_link.STL",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Link_0"
+    },
+    {
+      "mesh": "1.STL",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Link_1"
+    },
+    {
+      "mesh": "2.STL",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Link_2"
+    },
+    {
+      "mesh": "3.STL",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Link_3"
+    },
+    {
+      "mesh": "4.STL",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Link_4"
+    },
+    {
+      "mesh": "5.STL",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Link_5"
+    },
+    {
+      "mesh": "6.STL",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "Link_6"
+    }
+  ]
+}

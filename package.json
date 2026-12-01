@@ -1,0 +1,1 @@
+{"name":"jaka-python38-workbench","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.mjs"}}
